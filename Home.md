@@ -6,6 +6,7 @@ AGA stands for Alice's geometric adventure and it's a temporary working name
 
 - [Gamed design brainstorm](GameDesignBrainStorm)
 
+- [Levels brainstorm](LevelsBrinstorm)
 
 # Links
 
