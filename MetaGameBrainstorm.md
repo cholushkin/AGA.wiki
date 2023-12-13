@@ -14,4 +14,8 @@
   - 1 artifact at the end
   - 1-5 collectible
   - 100-200 levels 
-  - 5000-1000 scores in butterflies 
+  - 5000-1000 scores in butterflies
+* Update for a game. Doesn't matter what progress concrete player has a new castles will have new settings and patterns as far as a player get update. So basically update is just something that makes player not get bored to keep them playing.
+ - Can introduce new setting
+   - monsters, decoration, collectibles, artefact, color scheme, some chunks
+ - Can introduce new chunks
