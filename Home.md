@@ -8,6 +8,8 @@ AGA stands for Alice's geometric adventure and it's a temporary working name
 
 - [Levels brainstorm](LevelsBrainstorm)
 
+- [Meta-game brainstorm](MetaGameBrainstorm)
+
 # Links
 
 * [Tasks](https://docs.google.com/spreadsheets/d/17Hd1zvAoxadn--tdcV0w4SWVUykqWgAgo9VPeew_gME/edit?usp=sharing)
